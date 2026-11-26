@@ -1,0 +1,49 @@
+# Gradle
+.gradle/
+**/build/
+.kotlin/
+
+# Android
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+.externalNativeBuild/
+.cxx/
+captures/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Build output
+dist/
+out/
+
+# Signing keys
+*.jks
+*.keystore
+keystore.properties
+signing.properties
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+credentials.json
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Operating system
+.DS_Store
+Thumbs.db
+Desktop.ini

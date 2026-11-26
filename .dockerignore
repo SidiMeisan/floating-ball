@@ -1,0 +1,49 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.idea
+.vscode
+**/*.iml
+
+# Gradle and Android caches
+.gradle
+**/.gradle
+**/build
+**/.kotlin
+**/.cxx
+**/.externalNativeBuild
+
+# Build output
+dist
+out
+**/*.apk
+**/*.aab
+
+# Local configuration
+local.properties
+**/local.properties
+
+# Signing keys and secrets
+**/*.jks
+**/*.keystore
+**/keystore.properties
+**/signing.properties
+**/.env
+**/.env.*
+**/secrets
+**/*.pem
+**/*.key
+**/credentials.json
+
+# Logs and temporary files
+**/*.log
+**/*.tmp
+**/*.bak
+
+# Operating system
+**/.DS_Store
+**/Thumbs.db
+**/Desktop.ini
